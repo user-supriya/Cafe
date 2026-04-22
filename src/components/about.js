@@ -22,7 +22,7 @@ function About() {
       <div className="font-bold mt-8 font-serif ml-10 ">
        <input className="h-10 w-32 bg-yellow-200 text-black rounded-full" type="button" value= "Learn More" >
        </input> 
-          <img className="-ml-20"src={Blast}>
+          <img className="-ml-20" src={Blast} alt="coffee blast">
           </img>
         </div>
          
@@ -31,7 +31,7 @@ function About() {
 <div>
 
 
-<img className="ml-80 " src={Coffee}></img></div>
+<img className="ml-80 " src={Coffee} alt="coffee cup"></img></div>
    
          
           
